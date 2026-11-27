@@ -253,11 +253,12 @@ namespace session2Task
         static int Sum(int max)
         {
             int total = 0;
-            for (int i = 1; i <= max; i++)
+            for (int i = 1; i <= max; i++)  // Changed '<' to '<=' so 'max' is included in the sum.
             {
-                total += i;
+                total += i;    //Changed '=+'  to '+=' so 'i' is added to 'total'.
             }
-            return total;
+            return total;    //Added a return statement to return the computed sum
+     
         }
 
 
